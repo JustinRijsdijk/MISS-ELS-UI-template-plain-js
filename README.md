@@ -19,6 +19,7 @@ Pick it with `Config.Theme = 'my-theme'` in MISS-ELS-UI's `config.lua`, or in ga
 - `style.css`: the look
 - `sdk/miss-els-ui-theme-sdk.js`: the theme SDK as one file (`window.MissElsUi`)
 - `demo.js`: a demo vehicle for trying the theme in a browser; not loaded in game
+- `jsconfig.json`: after `npm install`, editors like VS Code know the SDK's types and check the JavaScript
 
 ## Trying it in a browser
 
