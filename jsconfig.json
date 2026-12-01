@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["@justinrijsdijk/miss-els-ui-theme-sdk/global"],
+    "checkJs": true,
+    "strict": false,
+    "noEmit": true
+  },
+  "include": ["*.js"]
+}
