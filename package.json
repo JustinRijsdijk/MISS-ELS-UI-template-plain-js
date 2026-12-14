@@ -9,6 +9,6 @@
     "dev": "node scripts/serve.mjs"
   },
   "dependencies": {
-    "@justinrijsdijk/miss-els-ui-theme-sdk": "^1.0.0"
+    "@justinrijsdijk/miss-els-ui-theme-sdk": "^1.0.4"
   }
 }
