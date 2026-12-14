@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MISS-ELS-UI theme</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="hud" id="hud" hidden>
+      <div class="row" id="stages"></div>
+      <div class="row" id="tones"></div>
+      <div class="row">
+        <button type="button" id="highBeam">High beams</button>
+        <button type="button" id="horn">Horn</button>
+      </div>
+    </div>
+
+    <!-- the theme SDK as one file: window.MissElsUi (npm install updates it) -->
+    <script src="sdk/miss-els-ui-theme-sdk.js"></script>
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

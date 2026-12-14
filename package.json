@@ -1,0 +1,14 @@
+{
+  "name": "miss-els-ui-theme-plain-js",
+  "private": true,
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-sdk.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "dependencies": {
+    "@justinrijsdijk/miss-els-ui-theme-sdk": "^1.0.0"
+  }
+}
